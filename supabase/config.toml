@@ -1,0 +1,15 @@
+project_id = "ai-face-attendance-app"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+major_version = 15
+
+[functions.kiosk-verify]
+verify_jwt = false
+
+[functions.flag-missing-checkouts]
+verify_jwt = false
